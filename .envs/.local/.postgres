@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=engineroom
+POSTGRES_USER=OEFfiAGDWcnIKkAwObFSsctBivajUiqy
+POSTGRES_PASSWORD=cdonfsCgflzHJ13hjTqmw4zxRQnpWtkYw8Y0D2OKOgf8nAgO2kuEO3Zh1GeUGY12
